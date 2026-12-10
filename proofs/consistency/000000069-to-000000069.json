@@ -1,0 +1,8 @@
+{
+  "algorithm": "rfc6962",
+  "from_root": "0f9c90fcdddfda8bd52bb11c8a031f4377f87a22c2db84e36bda7007a98dbf1a",
+  "from_tree_size": 69,
+  "proof": [],
+  "to_root": "0f9c90fcdddfda8bd52bb11c8a031f4377f87a22c2db84e36bda7007a98dbf1a",
+  "to_tree_size": 69
+}
