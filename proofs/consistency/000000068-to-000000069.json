@@ -1,0 +1,12 @@
+{
+  "algorithm": "rfc6962",
+  "from_root": "79f014f5e81480253acdd654353c1f383b040d045fe030415985ea4f93e91272",
+  "from_tree_size": 68,
+  "proof": [
+    "1ab4288def9329f06e63feef399ecdd4d7ac30ec36a3a4ab4ed0c3dbeca79e78",
+    "6063285ffb7c26d614e319de1d2d997199a5f7ec773f9c32a5cbd2d6cf02627e",
+    "9ad3286b45f75c7a3448c6f6dc7ce71ef78e4e2863c043ca1143c7ebb7b9784a"
+  ],
+  "to_root": "0f9c90fcdddfda8bd52bb11c8a031f4377f87a22c2db84e36bda7007a98dbf1a",
+  "to_tree_size": 69
+}
