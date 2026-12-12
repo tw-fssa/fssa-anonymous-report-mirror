@@ -53,7 +53,7 @@
     "root_hash": "0f9c90fcdddfda8bd52bb11c8a031f4377f87a22c2db84e36bda7007a98dbf1a",
     "signature": "2ab3f1877939ef762e0256c23c4737e7ebfb8d58747ab16e38115e593b2c947c84b11a14392a480cecda68550ac7ef3263b0a039d25f60b25fffa936c4c51404",
     "signing_key_fp": "1ac1c1620560a0e390890a39f6bb6496",
-    "timestamp": "2026-12-12T13:17:40.241Z",
+    "timestamp": "2026-12-11T19:17:39.520Z",
     "tree_size": 69
   },
   "service": "fssa-anonymous-report",
@@ -72,5 +72,5 @@
     "week_starts_on": "monday",
     "week_timezone": "Asia/Taipei"
   },
-  "synced_at": "2026-12-12T17:17:37.000Z"
+  "synced_at": "2026-12-12T18:17:37.000Z"
 }
