@@ -1,6 +1,6 @@
 {
   "algorithm": "rfc6962",
-  "last_synced_at": "2026-12-20T08:17:37.000Z",
+  "last_synced_at": "2026-12-20T09:17:37.000Z",
   "privacy": "public-redacted",
   "root_hash": "72640cc276f2560d3c7f2e7c385a3b6c35c3651a34254a59b330e9708273fef1",
   "service": "fssa-anonymous-report",
