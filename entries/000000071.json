@@ -1,0 +1,13 @@
+{
+  "entry_type": "submission",
+  "idx": 71,
+  "leaf_data": {
+    "commit_digest": "4328f71c936a7e2d0a9ae813184b0b983dbb47f3a603f78fd54a8294cdf1d975",
+    "server_timestamp": "2026-12-21T11:29:47.796Z",
+    "signature": "3d611f93833ae7212f45d379572561859755c7d9a269004181465244ee7c14314022426c5c2cc93461f95778397704d241154bc21ec2488de4d9f05748697402",
+    "signing_key_fp": "1ac1c1620560a0e390890a39f6bb6496",
+    "type": "submission"
+  },
+  "leaf_hash": "378a3630a02393d27d846df366d95eb23de85a506206b44c2a30913637ebc105",
+  "timestamp": "2026-12-21T11:29:47.796Z"
+}
