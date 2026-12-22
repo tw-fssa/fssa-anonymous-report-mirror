@@ -4,14 +4,20 @@
     "algorithm": "rfc6962",
     "from_root": "c238e0a303755f5abb202bc8538d308cd1bfc8b8accb80a8e0258ad23d962041",
     "from_tree_size": 71,
-    "proof": [],
-    "to_root": "c238e0a303755f5abb202bc8538d308cd1bfc8b8accb80a8e0258ad23d962041",
-    "to_tree_size": 71
+    "proof": [
+      "b541fbb9af1ec2e08f41075f8d65412c021922b34b0d0f406b98e12219a18402",
+      "784432a002ef6becd8ebe6da5745561714fafd7e8dc131aebe6dc209be16259c",
+      "73bac7c7b5b4063362086838d3f49831e392390ce25df667f73efa872357c7c4",
+      "1ab4288def9329f06e63feef399ecdd4d7ac30ec36a3a4ab4ed0c3dbeca79e78",
+      "9ad3286b45f75c7a3448c6f6dc7ce71ef78e4e2863c043ca1143c7ebb7b9784a"
+    ],
+    "to_root": "f7510189d914c218396518e22d2ab077f2d971c11d2e0c3270f2e78062bc6975",
+    "to_tree_size": 72
   },
   "entries": {
-    "count": 71,
+    "count": 72,
     "first_idx": 1,
-    "last_idx": 71
+    "last_idx": 72
   },
   "keys": [
     {
@@ -50,27 +56,27 @@
   ],
   "privacy": "public-redacted",
   "root": {
-    "root_hash": "c238e0a303755f5abb202bc8538d308cd1bfc8b8accb80a8e0258ad23d962041",
-    "signature": "06e8de52f645fe13060de21606ac20143bc08391e4d6cc63b91c4e7eb09c42abbe68a1655c9677bfc5a8a4e3819864bfb7e6e2114298806e9d70266659c76500",
+    "root_hash": "f7510189d914c218396518e22d2ab077f2d971c11d2e0c3270f2e78062bc6975",
+    "signature": "e7c67ff2ae3cc584103458e8e4c189aeb3b7c9b3abd2029259976313f42b63765146a1df39c403a113369aeaf481fc1bf5479648229294f3d0d5c5ea31646f0d",
     "signing_key_fp": "1ac1c1620560a0e390890a39f6bb6496",
-    "timestamp": "2026-12-21T12:17:39.845Z",
-    "tree_size": 71
+    "timestamp": "2026-12-22T05:17:41.835Z",
+    "tree_size": 72
   },
   "service": "fssa-anonymous-report",
   "size": {
-    "tree_size": 71
+    "tree_size": 72
   },
   "source": "https://report.fssakh.org",
   "stats": {
-    "last_entry_at": "2026-12-21T11:29:47.796Z",
+    "last_entry_at": "2026-12-22T04:49:54.568Z",
     "pending_total": 1,
-    "root_hash": "c238e0a303755f5abb202bc8538d308cd1bfc8b8accb80a8e0258ad23d962041",
+    "root_hash": "f7510189d914c218396518e22d2ab077f2d971c11d2e0c3270f2e78062bc6975",
     "submissions_this_week": 1,
     "submissions_total": 20,
-    "tree_size": 71,
+    "tree_size": 72,
     "week_start": "2026-12-20T16:00:00.000Z",
     "week_starts_on": "monday",
     "week_timezone": "Asia/Taipei"
   },
-  "synced_at": "2026-12-22T04:17:37.000Z"
+  "synced_at": "2026-12-22T05:17:37.000Z"
 }
