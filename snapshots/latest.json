@@ -2,13 +2,9 @@
   "algorithm": "rfc6962",
   "consistency": {
     "algorithm": "rfc6962",
-    "from_root": "f7510189d914c218396518e22d2ab077f2d971c11d2e0c3270f2e78062bc6975",
-    "from_tree_size": 72,
-    "proof": [
-      "3a4cb45115ca64a2fc93be03291e0926f9adf701ee4d8efa9042a0bd8b23a158",
-      "d1e8f1fd474762de781fbd908083bf9337c608c309d4cbf8c7175648552d0d2a",
-      "9ad3286b45f75c7a3448c6f6dc7ce71ef78e4e2863c043ca1143c7ebb7b9784a"
-    ],
+    "from_root": "f85284c7b7cdf801b25d932a6edb58f9e2ab14a836bcf071921ac58a925edd21",
+    "from_tree_size": 73,
+    "proof": [],
     "to_root": "f85284c7b7cdf801b25d932a6edb58f9e2ab14a836bcf071921ac58a925edd21",
     "to_tree_size": 73
   },
@@ -57,7 +53,7 @@
     "root_hash": "f85284c7b7cdf801b25d932a6edb58f9e2ab14a836bcf071921ac58a925edd21",
     "signature": "f0342f1560375215fb156bff33fe0c51da91aa5766eebce114170a16d8ec44d4df38c73331707fa6e79102a5a53287992ccae2084331af0d565c807843095d0d",
     "signing_key_fp": "1ac1c1620560a0e390890a39f6bb6496",
-    "timestamp": "2026-12-24T00:17:40.995Z",
+    "timestamp": "2026-12-24T01:17:40.458Z",
     "tree_size": 73
   },
   "service": "fssa-anonymous-report",
@@ -76,5 +72,5 @@
     "week_starts_on": "monday",
     "week_timezone": "Asia/Taipei"
   },
-  "synced_at": "2026-12-24T00:17:37.000Z"
+  "synced_at": "2026-12-24T01:17:37.000Z"
 }
