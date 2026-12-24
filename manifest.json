@@ -1,9 +1,9 @@
 {
   "algorithm": "rfc6962",
-  "last_synced_at": "2026-12-23T23:17:37.000Z",
+  "last_synced_at": "2026-12-24T00:17:37.000Z",
   "privacy": "public-redacted",
-  "root_hash": "f7510189d914c218396518e22d2ab077f2d971c11d2e0c3270f2e78062bc6975",
+  "root_hash": "f85284c7b7cdf801b25d932a6edb58f9e2ab14a836bcf071921ac58a925edd21",
   "service": "fssa-anonymous-report",
   "source": "https://report.fssakh.org",
-  "tree_size": 72
+  "tree_size": 73
 }

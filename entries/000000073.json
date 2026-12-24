@@ -1,0 +1,14 @@
+{
+  "entry_type": "reply",
+  "idx": 73,
+  "leaf_data": {
+    "commit_digest": "4d39ffb0ec5f2261668350a9fe3cbf06cf7c92a727a030dc41b44b376f32af00",
+    "reply_text_hash": "0723373d669e162289b0bcbdb5d81f6a36dde304ea1e60e63f097ef3f3a64d59",
+    "signature": "227cd4dd8e508519ba1bc61770a490725f268bd629cccf5b47cf988b8b66a457d496f65c73096bf3f91cbf17db28a5e4354f2d4c965ccc0fd16de53a48665206",
+    "signing_key_fp": "6f333fd49c9bd92880d32b01bbdb3f59",
+    "timestamp": "2026-12-23T23:49:42.556Z",
+    "type": "reply"
+  },
+  "leaf_hash": "0949c259374efcc7aad68439f8aa6b92d933d0161e730b0eba9dd46cb4c7214a",
+  "timestamp": "2026-12-23T23:49:42.556Z"
+}
