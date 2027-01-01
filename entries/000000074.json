@@ -1,0 +1,15 @@
+{
+  "entry_type": "decision",
+  "idx": 74,
+  "leaf_data": {
+    "commit_digest": "4328f71c936a7e2d0a9ae813184b0b983dbb47f3a603f78fd54a8294cdf1d975",
+    "decision_text_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "decision_type": "accepted",
+    "signature": "16b52ccb8eb72117d20a1605db7ae30d9afb35c23bc1e2d028b2510932f737fe3132994981a099bf21be576d7e546754b2fa9322dd2ad10a0ad6b3dd71ce3002",
+    "signing_key_fp": "6f333fd49c9bd92880d32b01bbdb3f59",
+    "timestamp": "2027-01-01T14:13:38.282Z",
+    "type": "decision"
+  },
+  "leaf_hash": "c721149b69c4b90119831a04c7a087d88f366b029cf04b129493adde7eee794a",
+  "timestamp": "2027-01-01T14:13:38.282Z"
+}
