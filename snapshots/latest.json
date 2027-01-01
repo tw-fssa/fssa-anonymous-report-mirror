@@ -2,14 +2,9 @@
   "algorithm": "rfc6962",
   "consistency": {
     "algorithm": "rfc6962",
-    "from_root": "f85284c7b7cdf801b25d932a6edb58f9e2ab14a836bcf071921ac58a925edd21",
-    "from_tree_size": 73,
-    "proof": [
-      "d1e8f1fd474762de781fbd908083bf9337c608c309d4cbf8c7175648552d0d2a",
-      "6386d7ce3928d13c4811f84ed307b22f4adcd7ea7be01f71a1f5e094899bc4b7",
-      "3a4cb45115ca64a2fc93be03291e0926f9adf701ee4d8efa9042a0bd8b23a158",
-      "9ad3286b45f75c7a3448c6f6dc7ce71ef78e4e2863c043ca1143c7ebb7b9784a"
-    ],
+    "from_root": "e692518c7c621d60b2dda06bd887cdb33341d3a8a92c8927227089ac36ff045f",
+    "from_tree_size": 74,
+    "proof": [],
     "to_root": "e692518c7c621d60b2dda06bd887cdb33341d3a8a92c8927227089ac36ff045f",
     "to_tree_size": 74
   },
@@ -77,5 +72,5 @@
     "week_starts_on": "monday",
     "week_timezone": "Asia/Taipei"
   },
-  "synced_at": "2027-01-01T14:17:37.000Z"
+  "synced_at": "2027-01-01T15:17:37.000Z"
 }
